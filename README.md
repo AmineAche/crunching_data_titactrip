@@ -1,8 +1,8 @@
-# 🚌 TicTacTrip Data Crunching
+# TicTacTrip Data Crunching
 
 Ce projet analyse les données de tickets de transport de TicTacTrip.
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 crunching_tictactrip/
@@ -16,14 +16,14 @@ crunching_tictactrip/
 └── dashboard.py       # Dashboard Streamlit
 ```
 
-## 🚀 Installation
+## Installation
 
 1. Installer les dépendances :
 ```bash
 pip install -r requirements.txt
 ```
 
-## 📊 Utilisation
+## Utilisation
 
 ### Notebook Jupyter
 
@@ -48,14 +48,14 @@ streamlit run dashboard.py
 ```
 
 Le dashboard comprend :
-- 🏠 **Vue d'ensemble** : Métriques globales et graphiques principaux
-- 💰 **Analyse des prix** : Distribution, prix vs distance, prix par compagnie
-- 📅 **Analyse temporelle** : Distribution par jour/heure, saisonnalité
-- 🗺️ **Analyse géographique** : Top villes, routes populaires
-- 🚌 **Compagnies** : Statistiques par compagnie
+- **Vue d'ensemble** : Métriques globales et graphiques principaux
+- **Analyse des prix** : Distribution, prix vs distance, prix par compagnie
+- **Analyse temporelle** : Distribution par jour/heure, saisonnalité
+- **Analyse géographique** : Top villes, routes populaires
+- **Compagnies** : Statistiques par compagnie
 - 📊 **Statistiques détaillées** : Corrélations et distributions
 
-## 📝 Fonctions disponibles
+## Fonctions disponibles
 
 ### Data Preparation (`functions/data_prep/`)
 
